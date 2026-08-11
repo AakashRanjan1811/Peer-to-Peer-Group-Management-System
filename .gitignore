@@ -1,0 +1,4 @@
+client/client
+tracker/tracker
+*.o
+*.exe
